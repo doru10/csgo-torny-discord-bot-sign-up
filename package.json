@@ -1,0 +1,27 @@
+{
+  "name": "csgo-torny-discord-bot-sign-up",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doru10/csgo-torny-discord-bot-sign-up.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/doru10/csgo-torny-discord-bot-sign-up/issues"
+  },
+  "homepage": "https://github.com/doru10/csgo-torny-discord-bot-sign-up#readme",
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "google-auth-library": "^10.7.0",
+    "google-spreadsheet": "^5.3.0"
+  }
+}
